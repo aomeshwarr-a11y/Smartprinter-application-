@@ -1,0 +1,6 @@
+{
+  "name": "SmartPrinter",
+  "description": "Official Android companion for smartprinter.in — cloud document printing, PDF preview, kiosk QR scanning, and UPI checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

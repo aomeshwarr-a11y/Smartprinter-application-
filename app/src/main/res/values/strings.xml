@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartPrinter</string>
+    <string name="tagline_subtitle">On-Demand Cloud Printing • Zayvion</string>
+
+    <!-- Navigation -->
+    <string name="nav_portal">Print Hub</string>
+    <string name="nav_prep">Prep &amp; Quote</string>
+    <string name="nav_scan">Scan Kiosk</string>
+    <string name="nav_support">Support</string>
+
+    <!-- Portal WebView -->
+    <string name="portal_ssl_badge">SSL/TLS Encrypted • Auto-Purge 24h</string>
+    <string name="portal_loading">Connecting to smartprinter.in…</string>
+    <string name="portal_offline_title">Unable to reach smartprinter.in</string>
+    <string name="portal_offline_body">Check your internet connection and try again, or use Prep &amp; Quote offline to preview PDFs and estimate print costs.</string>
+    <string name="action_retry">Retry Connection</string>
+    <string name="action_reload">Reload</string>
+    <string name="action_open_browser">Open in Browser</string>
+    <string name="action_home_portal">Portal Home</string>
+    <string name="action_back">Go Back</string>
+
+    <!-- Prep & Quote -->
+    <string name="prep_hero_title">Print-Ready in Seconds</string>
+    <string name="prep_hero_subtitle">Inspect PDF page count, preview sheets, and estimate costs before uploading to a SmartPrinter kiosk.</string>
+    <string name="action_pick_document">Select PDF / Document</string>
+    <string name="action_pick_photo">Select Photo</string>
+    <string name="action_send_to_portal">Upload on smartprinter.in</string>
+    <string name="prep_no_file_title">No document selected yet</string>
+    <string name="prep_no_file_desc">Pick a PDF, DOCX, or photo from your phone—or share any file directly from WhatsApp, Drive, or Files.</string>
+    <string name="prep_color_bw">Black &amp; White</string>
+    <string name="prep_color_full">Full Color</string>
+    <string name="prep_duplex_single">Single-Sided</string>
+    <string name="prep_duplex_double">Double-Sided (Duplex)</string>
+    <string name="prep_copies">Copies</string>
+    <string name="prep_est_note">Indicative campus estimate (final kiosk rate is confirmed on smartprinter.in prior to Cashfree/UPI checkout).</string>
+
+    <!-- Kiosk Scanner -->
+    <string name="scan_title">Scan SmartPrinter Kiosk QR</string>
+    <string name="scan_subtitle">Point your camera at the QR code on any SmartPrinter campus or retail kiosk.</string>
+    <string name="scan_permission_title">Camera Access Needed for QR Scan</string>
+    <string name="scan_permission_desc">Grant camera access to scan physical kiosk QR codes instantly, or type a kiosk ID below.</string>
+    <string name="action_grant_camera">Enable Camera Scanner</string>
+    <string name="scan_manual_label">Enter Kiosk Code or smartprinter.in URL</string>
+    <string name="scan_manual_hint">e.g., KIOSK-104 or https://smartprinter.in/...</string>
+    <string name="action_open_kiosk">Open Kiosk in Portal</string>
+    <string name="scan_recent_kiosks">Recent Kiosks &amp; Quick Links</string>
+
+    <!-- Support -->
+    <string name="support_title">SmartPrinter Support</string>
+    <string name="support_company">Operated by Zayvion Private Limited</string>
+    <string name="support_hours">Monday – Saturday • 9:00 AM – 7:00 PM IST</string>
+    <string name="support_email_primary">support@smartprinter.in</string>
+    <string name="support_email_admin">admin@smartprinter.in</string>
+    <string name="support_privacy_title">Zero-Retention Security</string>
+    <string name="support_privacy_desc">All documents are encrypted via SSL/TLS in transit and automatically purged from cloud storage once printing completes or within 24 hours.</string>
+    <string name="support_payment_title">Cashfree &amp; UPI Payments</string>
+    <string name="support_payment_desc">Pay seamlessly using UPI apps (GPay, PhonePe, Paytm), cards, or net banking powered by RBI-authorized gateways.</string>
+</resources>
